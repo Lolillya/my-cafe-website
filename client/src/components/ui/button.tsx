@@ -18,7 +18,7 @@ export const Button = ({
   variant,
 }: ButtonProps) => {
   const baseStyles =
-    'p-4 rounded-md font-medium transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2 cursor-pointer shadow-md hover:shadow-lg';
+    'sm:p-4 p-4 text-sm sm:text-base rounded-md font-medium transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2 cursor-pointer shadow-md hover:shadow-lg';
 
   const variantStyles = {
     '1': 'bg-primary text-onPrimary focus:ring-primary',
