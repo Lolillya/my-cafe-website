@@ -7,7 +7,7 @@ export const ExploreSection = () => {
   return (
     <section className="py-20">
       <div className="container flex flex-col items-center">
-        <div className="flex flex-col items-center py-16 gap-5">
+        <div className="flex flex-col items-center gap-5">
           <h2>explore the cafe</h2>
           <p className="text-center md:w-2/3 text-primary/50">
             Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus optio
@@ -15,7 +15,7 @@ export const ExploreSection = () => {
           </p>
         </div>
 
-        <div className="flex gap-10">
+        <div className="flex-col gap-10 flex sm:flex-row pt-20">
           {/* EXPLORE CARDS */}
           <div className="rounded-md shadow-md px-8 py-10 flex flex-col items-center cursor-pointer hover:shadow-lg transition-all duration-200">
             <h3>our catering</h3>
