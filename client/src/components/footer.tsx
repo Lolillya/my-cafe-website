@@ -10,7 +10,7 @@ export const Footer = () => {
               <img src={Logo} alt="Logo" width={100} />
             </div>
 
-            <div className="flex flex-col w-2/5 gap-1">
+            <div className="flex flex-col  sm:w-2/5 gap-1">
               <strong>Subscribe to our Newsletter</strong>
               <input
                 type="text"

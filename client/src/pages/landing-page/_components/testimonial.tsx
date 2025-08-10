@@ -51,7 +51,7 @@ export const Testimonial = () => {
           </div>
         </div>
 
-        <div className="flex gap-10 my-10">
+        <div className="flex gap-10 my-10 sm:flex-row flex-col">
           {/* EXPLORE CARDS */}
           <div className="rounded-md shadow-md flex flex-col items-center cursor-pointer hover:shadow-lg transition-all duration-200">
             <img src="https://github.com/shadcn.png" alt="icon" />
