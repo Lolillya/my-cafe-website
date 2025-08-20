@@ -40,11 +40,11 @@ export const HeroSection = () => {
             </p>
 
             <div className="flex gap-5">
-              <Button variant="1" className="flex items-center">
+              <Button variant="1" className="flex items-center gap-2">
                 <DownloadIcon />
                 <span>download app</span>
               </Button>
-              <Button variant="2" className="flex items-center">
+              <Button variant="2" className="flex items-center gap-2">
                 <BagIcon />
                 <span>shop coffee</span>
               </Button>
